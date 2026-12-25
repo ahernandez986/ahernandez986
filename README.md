@@ -2,6 +2,8 @@
 
 **Tech Lead | Java · Spring Boot · Python · React** · Estado de México, México
 
+[LinkedIn](https://www.linkedin.com/in/alejandro-hernandez-9a5106124/)
+
 Tech Lead con más de 15 años de experiencia en desarrollo de software. Hoy lidero un equipo de 5 personas que moderniza sistemas legacy hacia microservicios. Defino la arquitectura, reviso código y también programo.
 
 ## Experiencia
